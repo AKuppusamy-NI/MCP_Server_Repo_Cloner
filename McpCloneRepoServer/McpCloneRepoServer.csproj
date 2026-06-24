@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Console application targeting the latest stable .NET available in this workspace. -->
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>McpCloneRepoServer</RootNamespace>
+    <AssemblyName>McpCloneRepoServer</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The Model Context Protocol C# SDK: gives us AddMcpServer(),
+         WithStdioServerTransport(), WithToolsFromAssembly(), and the
+         [McpServerToolType] / [McpServerTool] attributes. -->
+    <PackageReference Include="ModelContextProtocol" Version="1.2.0" />
+
+    <!-- Generic Host: provides dependency injection, configuration, and logging
+         (the same building blocks ASP.NET Core uses). -->
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+</Project>
